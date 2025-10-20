@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Ghaida Al-Luhaibi
 
-<!--
-**ghaida1517-tech/ghaida1517-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Master’s Student in Computer Science (AI Track)** at Umm Al-Qura University  
+💡 **Focus:** Explainable AI (XAI) for Time-Series Forecasting, Predictive Maintenance, and ML Benchmarking  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Interests
+- Explainable AI (SHAP, LIME, Integrated Gradients, Attention)
+- Time-Series Forecasting & Economic Modeling
+- Predictive Maintenance & Vibration Signal Analysis
+- Data Mining, Optimization, and Neural Networks
+
+---
+
+### 🔬 Current Projects
+- **XAI Benchmark for Time-Series** → Systematic Review & Experimental Framework  
+- **PdM Fault Diagnosis** → CNN-based vibration signal classification (CWRU / ESPset)  
+- **ML Courseworks** → Regression, Classification, and Evaluation Reports
+
+---
+
+### 🛠️ Tech Stack
+`Python` • `PyTorch` • `scikit-learn` • `Tableau` • `SQL` • `Notion` • `Google Colab`
+
+---
+
+### 📫 Get in Touch
+- ✉️ [Ghaida1517@gmail.com](mailto:Ghaida1517@gmail.com)
+- 🌐 [LinkedIn (optional later)]
