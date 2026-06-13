@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Ghaida Al-Luhaibi
+# Hi there 👋 I'm Ghaida 
 
 🎓 **Master’s Student in Computer Science (AI Track)** at Umm Al-Qura University  
 💡 **Focus:** Explainable AI (XAI) for Time-Series Forecasting, Predictive Maintenance, and ML Benchmarking  
