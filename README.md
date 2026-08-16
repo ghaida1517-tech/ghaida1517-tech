@@ -27,4 +27,5 @@
 
 ### 📫 Get in Touch
 - ✉️ [Ghaida1517@gmail.com](mailto:Ghaida1517@gmail.com)
-- 🌐 [LinkedIn (optional later)]
+- 🌐 www.linkedin.com/in/ghaida-alluhaibi
+
